@@ -13,7 +13,6 @@
 - [Configuration Guide](Configuration-Guide)
 - [Getting a Last.fm API Key](Getting-a-Last.fm-API-Key)
 - [Using the Plug-in](Using-the-Plugin)
-- [Nightly Builds](Nightly-Builds)
 - [Troubleshooting](Troubleshooting)
 - [FAQ](FAQ)
 
