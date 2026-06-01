@@ -56,9 +56,3 @@ Chicago
 The plug-in checks Last.fm every 15 seconds.
 
 Your Yahoo! Messenger status updates automatically.
-
----
-
-# 🖱️ Clicking the Status
-
-Clicking the status opens the Last.fm track page.
