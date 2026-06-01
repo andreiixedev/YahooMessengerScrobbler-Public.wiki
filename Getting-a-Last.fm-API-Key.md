@@ -34,13 +34,12 @@ Y!M Scrobbler
 
 Yahoo! Messenger Last.fm status plug-in
 
-## Application Website
-
-https://github.com/YOUR_USERNAME/YOUR_REPOSITORY
 
 ## Callback URL
 
 Leave empty
+
+<img width="470" height="603" alt="Capture" src="https://github.com/user-attachments/assets/05bbaaec-3510-4e8b-a9cf-2766deda300b" />
 
 ---
 
