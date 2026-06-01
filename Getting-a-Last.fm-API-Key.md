@@ -8,7 +8,7 @@ Y!M Scrobbler requires a Last.fm API key.
 
 Visit:
 
-https://www.last.fm/
+https://www.last.fm/join
 
 Create an account if you don't already have one.
 
